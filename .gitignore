@@ -1,0 +1,33 @@
+# Environment
+.env
+
+# Virtualenv
+.venv/
+venv/
+
+# Project artifacts
+artifacts/
+
+# Python cache/bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# OS / tools
+.DS_Store
+.idea/
+.vscode/
+
+# Test/coverage
+.pytest_cache/
+.coverage
+coverage.xml
+
+# Build outputs
+build/
+dist/
+
+# Node (if used for tooling)
+node_modules/

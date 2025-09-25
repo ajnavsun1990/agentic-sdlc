@@ -1,0 +1,1 @@
+Founder app to track monthly spend, auto-categorize transactions, OCR receipts, and summarize monthly insights. Users approve PRD before HLD.

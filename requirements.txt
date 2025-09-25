@@ -1,0 +1,16 @@
+semantic-kernel
+openai
+pydantic
+typer
+pyyaml
+rich
+chromadb
+pytest
+pytest-asyncio
+opentelemetry-api
+opentelemetry-sdk
+opentelemetry-exporter-otlp
+opentelemetry-instrumentation-logging
+
+pydantic-settings
+pytest-cov
